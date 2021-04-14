@@ -1,4 +1,4 @@
-Welcome to the custom-in-out wiki!
+Welcome to the custom-in-out wiki! Pick a topic from the left side menu.
 
 ## Installation
 1. Follow the [installation instructions for Spicetify-cli](https://github.com/khanhas/spicetify-cli/wiki/Installation)
