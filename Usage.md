@@ -1,4 +1,3 @@
-## Usage
 ### Scrub 5 seconds
 To scrub backwards or forwards in Spotify Press Alt + Arrow keys (left/right)
 ### Set custom in-point or out-point
