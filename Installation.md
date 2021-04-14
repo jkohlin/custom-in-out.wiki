@@ -4,3 +4,6 @@
 3. Open a terminal and initialize the extension `spicetify config extensions skip.mjs`
 4. Apply the extension to restart Spotify `spicetify apply`
 
+
+## Uninstallation
+Simply remove the file _skip.mjs_ from the extensions folder and run `spicetify apply`
